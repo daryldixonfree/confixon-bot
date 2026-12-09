@@ -1,11 +1,11 @@
 {
-  "message_id": 818,
+  "message_id": 819,
   "configs": [
-    "vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?path=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#%40filembad",
-    "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%40filembad",
-    "vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?path=%2F&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#%40filembad",
-    "vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@de-fra-2.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&fp=firefox&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#%40filembad",
-    "vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?path=%2F%3FTELEGRAM--Npv_iR--Npv_iR--Npv_iR--Npv_iR%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#%40filembad"
+    "vmess://eyJ2IjoiMiIsInBzIjoiQGZpbGVtYmFkIiwiYWRkIjoiNjcuMjIwLjg1LjQ2IiwicG9ydCI6IjE4MDAwIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIiLCJpbnNlY3VyZSI6IjAiLCJ2Y24iOiIiLCJwY3MiOiIifQ==",
+    "vless://eb5391dc-2b87-4141-9f8a-ce6956d8f979@168.119.97.118:443?security=reality&encryption=none&pbk=PCJTnX1bXxTj1kovn7SkKDWblbYkT4NAxhbHn_0Xw3E&headerType=none&fp=chrome&spx=%2F23e407b78105c99%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&sni=images.apple.com&sid=ef94fb929a#%40filembad",
+    "vless://4001213f-540e-42b3-8b70-b812a6ae981f@9.205.153.93:443?security=reality&encryption=none&pbk=2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.msftconnecttest.com&sid=3e58f1cd0d95a553#%40filembad",
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#%40filembad",
+    "vless://399c9cc0-6b40-4e09-a1c6-be1aaecedbfe@82.139.242.104:35738?security=reality&encryption=none&pbk=CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.ebay.com#%40filembad"
   ],
-  "timestamp": 1796764074
+  "timestamp": 1796808206
 }
