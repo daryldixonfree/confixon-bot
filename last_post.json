@@ -1,11 +1,11 @@
 {
-  "message_id": 822,
+  "message_id": 823,
   "configs": [
-    "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.10:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%40filembad",
-    "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@1y1q6-de2.happy-cozy.com:443?security=reality&encryption=none&pbk=7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU&headerType=none&fp=firefox&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&sni=deepl.com&sid=0b13a6123f41#%40filembad",
-    "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%40filembad",
-    "vless://96a1b27b-fc70-428b-965f-d4e4816bbcc3@sos.v4.rnpteam.com:443?encryption=none&security=tls&type=ws&headerType=none&path=%2F&host=force3-xn.xelfona.ir&sni=force3-xn.xelfona.ir&pcs=6280355d1e83e258ed02f53a3eb973a5c1c08d040a4bd57dfdfc707766a7f6c0&pinSHA256=6280355d1e83e258ed02f53a3eb973a5c1c08d040a4bd57dfdfc707766a7f6c0#%40filembad",
-    "vless://e91a08fa-f796-45e9-a55d-a9c814ccb556@dol.roytg.com:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=2kMtZ2qV1FEFz32rxNy36YhgkogRnwtufucgy0drrSw&security=reality&sid=fc5009f0c25385e5&sni=dol.roytg.com&type=tcp#%40filembad"
+    "vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?mode=gun&security=reality&encryption=none&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&fp=firefox&type=grpc&serviceName=grpc&sni=dji.com&sid=09487e55#%40filembad",
+    "vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d2l5x8n8kpppv.cloudfront.net:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=d2l5x8n8kpppv.cloudfront.net#%40filembad",
+    "vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d3o03cukaajh88.cloudfront.net:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=d3o03cukaajh88.cloudfront.net#%40filembad",
+    "vless://50414e45-4c5f-5a45-5553-ccc0e8cd3a83@45.12.30.196:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2Fccc0e8cd3a83&host=fgzb39ezu86s.ycz7syeeu3is.workers.dev&packetEncoding=xudp&sni=fgzb39ezu86s.ycz7syeeu3is.workers.dev#%40filembad",
+    "vless://784c9548-434a-4412-979f-08f73f2c61c4@138.124.249.238:48207?security=reality&encryption=mlkem768x25519plus.native.0rtt.j9QeZcwQKuJ78F1yn4gZQWJlWeC14GauS2o87-7UFW0&pbk=LNvsNMx13RnBPyP4xz1RObWPBQDlWwe0Sx80Znnw10Q&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=df31518c8c24f283#%40filembad"
   ],
-  "timestamp": 1796979167
+  "timestamp": 1797041251
 }
