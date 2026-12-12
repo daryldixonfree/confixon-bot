@@ -1,11 +1,11 @@
 {
-  "message_id": 823,
+  "message_id": 824,
   "configs": [
-    "vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?mode=gun&security=reality&encryption=none&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&fp=firefox&type=grpc&serviceName=grpc&sni=dji.com&sid=09487e55#%40filembad",
-    "vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d2l5x8n8kpppv.cloudfront.net:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=d2l5x8n8kpppv.cloudfront.net#%40filembad",
-    "vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d3o03cukaajh88.cloudfront.net:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=d3o03cukaajh88.cloudfront.net#%40filembad",
-    "vless://50414e45-4c5f-5a45-5553-ccc0e8cd3a83@45.12.30.196:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2Fccc0e8cd3a83&host=fgzb39ezu86s.ycz7syeeu3is.workers.dev&packetEncoding=xudp&sni=fgzb39ezu86s.ycz7syeeu3is.workers.dev#%40filembad",
-    "vless://784c9548-434a-4412-979f-08f73f2c61c4@138.124.249.238:48207?security=reality&encryption=mlkem768x25519plus.native.0rtt.j9QeZcwQKuJ78F1yn4gZQWJlWeC14GauS2o87-7UFW0&pbk=LNvsNMx13RnBPyP4xz1RObWPBQDlWwe0Sx80Znnw10Q&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=df31518c8c24f283#%40filembad"
+    "vmess://eyJhZGQiOiJkYXNoYm9hcmQubml4b250aG9zdC50b3AiLCJpZCI6IjgxYzg4ZjQ2LTIzMWItNGE5Zi1iYzdiLThjZmQ5YmU1YzIxZiIsIm5ldCI6InRjcCIsInBvcnQiOjQxMDQyLCJwcyI6IkBmaWxlbWJhZCIsInNjeSI6ImF1dG8iLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+    "vless://cfc856cf-f830-4f58-889c-11a7af76784e@88.210.12.89:443?security=reality&encryption=none&pbk=cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=n4k8s2u3p7.kaspers.icu&sid=2e7feb84#%40filembad",
+    "vless://50414e45-4c5f-5a45-5553-d68dfa1db853@141.193.213.124:443?path=%2Fstream%2FPANEL_ZEUS%2Fd68dfa1db853%2Floc-0&security=tls&encryption=none&host=0jz0ygexukzs.zeus-vmerdp.workers.dev&fp=unsafe&type=ws&sni=0jz0ygexukzs.zeus-vmerdp.workers.dev#%40filembad",
+    "vless://a9326747-fcd9-466d-b451-9495457edfae@ultrade9.scalenot.com:443?security=reality&encryption=none&pbk=569wS1NplrATtDNPloCVs9H6kA2W05ab9KNMO7LFIhs&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=54861d36#%40filembad",
+    "vmess://eyJhZGQiOiJzci12aXA2LmFyd2FuZHBpbmcuY29tIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjFlYzk5Mjc1LTU1ODQtNGViYi1iMmM2LTkwYWJiMDBmMzZiMCIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6Ijg0NDMiLCJwcyI6IkBmaWxlbWJhZCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
   ],
-  "timestamp": 1797041251
+  "timestamp": 1797097362
 }
