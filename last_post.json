@@ -1,11 +1,11 @@
 {
-  "message_id": 829,
+  "message_id": 830,
   "configs": [
-    "vless://14288ba3-e8e7-4287-bd29-992eb1c40958@104.21.84.217:443?path=%2Fws%23TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=ws.holograms.media&fp=chrome&type=ws&allowInsecure=0&sni=ws.holograms.media#%40filembad",
-    "vless://86a34033-54ba-43d7-9a8a-ca464b3c3d3e@85.202.207.194:443?security=reality&encryption=none&pbk=jSjImoxikOHxfrvf3MCvB-zo8zLyK_TXhe_vN4nmVQw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.google.com&sid=d15e50e9d81320bd#%40filembad",
-    "vless://1cb47241-7a0b-4c21-85b6-b4833772487c@172.64.67.206:2083?&security=tls&sni=io2.nnnr.me&type=ws&headerType=none&host=io2.nnnr.me&path=%2Ftrade%2Fbt%2Fstudent%2Fproxyip%3Dproxyip.sg.cmliussss.net%3Fed%3D2560fp%3Dchrome#%40Simchin_iR",
-    "vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQFNpbWNoaW5faVIiLCJzY3kiOiJhdXRvIiwic25pIjoiMzguOTEuMTA3LjQ5IiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
-    "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?security=reality&encryption=none&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=tradingview.com&sid=8f3c6e2a1b5d4f09#%40filembad"
+    "vmess://eyJhZGQiOiIxMDcuMTQ5LjM1LjE1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IkBmaWxlbWJhZCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+    "vless://7cd19b78-82d9-41a7-ab3b-deb35a923496@kioz.freezen.shop:2053?security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ps.freezen.shop#%40filembad",
+    "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.95.224.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40filembad",
+    "vless://7cd19b78-82d9-41a7-ab3b-deb35a923496@webam1.freezen.shop:2053?security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ps.freezen.shop#%40filembad",
+    "vless://7cd19b78-82d9-41a7-ab3b-deb35a923496@wb4.freezen.shop:2053?security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ps.freezen.shop#%40filembad"
   ],
-  "timestamp": 1797409324
+  "timestamp": 1797448680
 }
